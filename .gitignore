@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.vscode/
+
+img/
+*.png
+
+*.exe
+*.obj
+*.o
+
+output_surface_*.txt
+ 

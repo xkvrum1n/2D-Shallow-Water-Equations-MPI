@@ -1,0 +1,33 @@
+BENCHMARK RESULTS
+=================
+
+Generated at: 2026-04-30 19:19:42
+Grid size: 800 x 800
+Time steps: 600
+Measurement scope: compute-only time, output file writing disabled in benchmark mode
+
+Configuration     |      Run 1 |      Run 2 |      Run 3 |    Average |  Speedup | Efficiency
+---------------------------------------------------------------------------------------------
+Serial            |    5.12275 |    5.18511 |    5.09667 |    5.13484 |    1.000 |      1.000
+OpenMP 1 threads  |    5.65400 |    5.74100 |    5.80100 |    5.73200 |    0.896 |      0.896
+OpenMP 2 threads  |    3.19700 |    3.24600 |    3.58900 |    3.34400 |    1.536 |      0.768
+OpenMP 4 threads  |    2.56700 |    2.57800 |    2.47400 |    2.53967 |    2.022 |      0.505
+OpenMP 8 threads  |    2.27300 |    2.30700 |    2.19500 |    2.25833 |    2.274 |      0.284
+OpenMP 16 threads |    2.10900 |    2.12100 |    2.13700 |    2.12233 |    2.419 |      0.151
+OpenMP 32 threads |    2.05000 |    2.01700 |    2.07500 |    2.04733 |    2.508 |      0.078
+MPI 1 processes   |    6.46847 |    6.04659 |    5.67169 |    6.06225 |    0.847 |      0.847
+MPI 2 processes   |    3.05543 |    3.43656 |    3.35365 |    3.28188 |    1.565 |      0.782
+MPI 4 processes   |    2.53846 |    2.50717 |    2.32043 |    2.45535 |    2.091 |      0.523
+MPI 8 processes   |    2.04061 |    1.99676 |    1.97812 |    2.00516 |    2.561 |      0.320
+MPI 16 processes  |    4.40072 |    4.57796 |    4.54409 |    4.50759 |    1.139 |      0.071
+MPI 32 processes  |   49.29780 |   52.06440 |   50.82050 |   50.72757 |    0.101 |      0.003
+
+Automatic remarks
+-----------------
+- Fastest configuration by average time: MPI 8 processes (2.00516 s).
+- Each configuration was executed 3 times.
+- OpenMP and MPI were tested at 1, 2, 4, 8, 16, and 32 parallel units.
+- Values above the machine's practical parallel capacity may show saturation or slowdown due to overhead.
+- Serial is used as the baseline for speedup and efficiency.
+- Efficiency = speedup / number of threads or MPI processes.
+- These results are intended for performance comparison and report inclusion.
